@@ -1,0 +1,25 @@
+{
+  "name": "linear-backlog-sync",
+  "version": "1.0.0",
+  "description": "CLI tool to sync Linear projects/issues to markdown files and push edits back.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "pull": "ts-node src/index.ts pull",
+    "recommend": "ts-node src/index.ts recommend",
+    "strategy": "ts-node src/apply_strategy.ts",
+    "dry-run": "ts-node src/dry_run.ts",
+    "rollback": "ts-node src/rollback.ts",
+    "push": "ts-node src/index.ts push"
+  },
+  "dependencies": {
+    "@linear/sdk": "^28.0.0",
+    "dotenv": "^16.4.5",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
